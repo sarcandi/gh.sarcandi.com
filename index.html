@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gh.sarcandi.com</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0d0d0d;
+    --fg: #e0e0e0;
+    --dim: #555;
+    --accent: #7fff7f;
+  }
+  html, body { height: 100%; background: var(--bg); color: var(--fg); font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 14px; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 24px; }
+  .badge {
+    display: inline-block;
+    border: 1px solid var(--dim);
+    padding: 2px 8px;
+    font-size: 11px;
+    color: var(--dim);
+    letter-spacing: 0.08em;
+  }
+  h1 { font-size: clamp(16px, 4vw, 22px); font-weight: 500; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  p { color: var(--dim); font-size: 12px; text-align: center; line-height: 1.8; }
+  a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--dim); padding-bottom: 1px; }
+  a:hover { color: var(--accent); border-color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="badge">github pages</div>
+  <h1><span>gh</span>.sarcandi.com</h1>
+  <p>sandbox / experiments / static stuff<br>main site at <a href="https://sarcandi.com">sarcandi.com</a></p>
+</body>
+</html>
